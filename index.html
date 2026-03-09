@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enzela Neupane | Portfolio</title>
+  <link rel="stylesheet" href="hero_style.css">
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p id="typingText"></p>
+      <h1 class="name">Enzela Neupane</h1>
+      <h2 class="role">Frontend Developer</h2>
+      <div class="buttons">
+        <button class="btn" onclick="viewProject()">View Project</button>
+        <button class="btn outline" onclick="contactMe()">Contact Me</button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="profile.jpg" alt="Enzela Neupane">
+    </div>
+  </section>
+
+
+<section class="projects">
+
+  <div class="project-card">
+    <h3>Air Canvas</h3>
+    <p>Draw in air: hand movements converted into digital sketches in real-time.</p>
+    <p class="tech-stack">Tech stack: Python</p>
+    <button class="btn" onclick="openDemo('https://drive.google.com/file/d/1UvNryALbGUIYSn9N9UlUBhqdrHXCpMMy/view?usp=drive_link')">Demo</button>
+  </div>
+
+  <div class="project-card">
+    <h3>Image Captioning</h3>
+    <p>Analyzes images, understands content, and writes descriptive sentences.</p>
+    <p class="tech-stack">Tech stack: HTML, CSS, Python</p>
+    <button class="btn" onclick="openDemo('https://drive.google.com/file/d/1z65AxgNM7QXxX6BOxKA4gcDhnutNxtMe/view?usp=drive_link')">Demo</button>
+  </div>
+
+</section>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a computer engineering student with a focus on web development and creative projects. 
+      I enjoy building interactive applications using Python and Java, exploring AI and 
+      gesture-based systems, and turning ideas into real-world solutions. I love learning 
+      new technologies and constantly improving my skills to create meaningful digital experiences.
+    </p>
+  </section>
+
+
+ <section class="certificate">
+  <h2>Certificate</h2>
+  <p>
+    <a href="https://drive.google.com/file/d/1bmZr50rqbzY6S-71nPnryphkr2QTQd2H/view?usp=drive_link" 
+       target="_blank">
+       Machine Learning with Python Certificate
+    </a>
+  </p>
+</section>
+ 
+<section class="contact">
+  <h2>Contact</h2>
+
+  <form id="contactForm">
+    <label for="name">Name:</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+
+    <label for="email">Email:</label>
+    <input type="text" id="email" placeholder="Enter your email" required>
+
+    <label for="message">Message:</label>
+    <textarea id="message" placeholder="Write your message" required></textarea>
+
+    <button type="submit" class="btn">Send</button>
+  </form>
+</section>
+
+  <script src="hero_script.js"></script>
+
+</body>
+</html>
